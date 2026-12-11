@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vivaville.com/bourgogne/sitemap.xml
